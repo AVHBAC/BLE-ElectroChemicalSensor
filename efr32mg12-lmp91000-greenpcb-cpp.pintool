@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="ASCII"?>
+<device:XMLDevice xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:device="http://www.silabs.com/ss/hwconfig/document/device.ecore" name="pin_tool.EFR32MG12P433F1024GM48" partId="mcu.arm.efr32.mg12.efr32mg12p433f1024gm48" contextId="com.silabs.sdk.stack.super:4.4.3._-762760181">
+  <mode name="DefaultMode">
+    <property object="DefaultMode" propertyId="mode.diagramLocation" value="100, 100"/>
+    <property object="PA0" propertyId="pin.name" value="LMP2_I2C_SDA"/>
+    <property object="PA1" propertyId="pin.name" value="LMP2_I2C_SCL"/>
+    <property object="PA2" propertyId="pin.name" value="LMP2_MENB"/>
+    <property object="PA2" propertyId="pin.reserve" value="Reserved"/>
+    <property object="PA3" propertyId="pin.name" value="LMP2_VOUT"/>
+    <property object="PA5" propertyId="pin.name" value="LMP1_VOUT"/>
+    <property object="PB11" propertyId="pin.name" value="LMP1_I2C_SDA"/>
+    <property object="PB12" propertyId="pin.name" value="LMP1_I2C_SCL"/>
+    <property object="PB13" propertyId="pin.name" value="LMP1_MENB"/>
+    <property object="PB13" propertyId="pin.reserve" value="Reserved"/>
+    <property object="PC6" propertyId="pin.name" value="DAC_3W_SPI_RX"/>
+    <property object="PC7" propertyId="pin.name" value="DAC_3W_SPI_TX"/>
+    <property object="PC8" propertyId="pin.name" value="DAC_3W_SPI_SCLK"/>
+    <property object="PC9" propertyId="pin.name" value="DAC_CSB"/>
+    <property object="PD13" propertyId="pin.name" value="BATT_MON_HI"/>
+    <property object="PD14" propertyId="pin.name" value="BATT_MON_LOW"/>
+    <property object="PF0" propertyId="pin.name" value=""/>
+    <property object="PF1" propertyId="pin.name" value=""/>
+    <property object="PF2" propertyId="pin.name" value=""/>
+    <property object="PORTIO" propertyId="portio.adc0.location.pos" value="109"/>
+    <property object="PORTIO" propertyId="portio.dbg.enable.swclktck" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.dbg.enable.swdiotms" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.dbg.enable.swv" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.usart1.enable.clk" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.usart1.enable.cs" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.usart1.enable.rx" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.usart1.enable.tx" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.usart1.location.clk" value="11"/>
+    <property object="PORTIO" propertyId="portio.usart1.location.cs" value="11"/>
+    <property object="PORTIO" propertyId="portio.usart1.location.rx" value="10"/>
+    <property object="PORTIO" propertyId="portio.usart1.location.tx" value="12"/>
+    <property object="USART0" propertyId="ABPeripheral.included" value="true"/>
+    <property object="USART1" propertyId="ABModule.selectedRequirement" value="usart%T%SL_SPIDRV_DAC%T%sl_spidrv_dac_config.h"/>
+    <property object="USART1" propertyId="ABPeripheral.included" value="true"/>
+  </mode>
+  <modeTransition>
+    <property object="RESET &#x2192; DefaultMode" propertyId="modeTransition.source" value="RESET"/>
+    <property object="RESET &#x2192; DefaultMode" propertyId="modeTransition.target" value="DefaultMode"/>
+  </modeTransition>
+</device:XMLDevice>
